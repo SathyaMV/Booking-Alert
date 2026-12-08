@@ -1,0 +1,41 @@
+{
+  "movie_keywords": ["avengers", "doomsday"],
+  "pages": {
+    "chennai":   "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735",
+    "sullurpeta": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-sullurpeta-MV176735"
+  },
+  "theatres": [
+    {
+      "id": "gk-porur",
+      "name": "GK Cinemas, Porur",
+      "pages": ["chennai"],
+      "include_all": ["gk"],
+      "include_any": ["porur", "gk cinemas"],
+      "exclude": ["gayathiri", "maduranthakam"]
+    },
+    {
+      "id": "rakki-kilambakkam",
+      "name": "Rakki EPIQ, Kilambakkam",
+      "pages": ["chennai"],
+      "include_all": ["rakki"],
+      "include_any": ["kilambakkam", "epiq", "epic"],
+      "exclude": ["ambattur"]
+    },
+    {
+      "id": "v-epiq-sullurpeta",
+      "name": "V Celluloids V EPIQ, Sullurpeta",
+      "pages": ["sullurpeta", "chennai"],
+      "include_all": ["epiq"],
+      "include_any": ["sullurpeta", "v celluloids", "v epiq"],
+      "exclude": []
+    },
+    {
+      "id": "pvr-xb-velachery",
+      "name": "PVR PXL, XB Mall Velachery",
+      "pages": ["chennai"],
+      "include_all": ["xb"],
+      "include_any": ["velachery", "pvr", "pxl"],
+      "exclude": []
+    }
+  ]
+}

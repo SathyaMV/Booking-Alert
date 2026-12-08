@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: doomsday-watcher
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: POLL_SECONDS
+        value: "60"
+      - key: EMAIL_TO
+        value: sathyamv164@gmail.com
+      - key: WHATSAPP_TO
+        value: "+919944737164"
+      - key: GMAIL_USER
+        sync: false
+      - key: GMAIL_APP_PASSWORD
+        sync: false
+      - key: CALLMEBOT_APIKEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true
